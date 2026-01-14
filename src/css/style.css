@@ -1,0 +1,772 @@
+@import url('//fast.fonts.net/cssapi/10cb4fe9-bb5c-4215-af53-2530d7754982.css');
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+
+
+
+
+.state--title {
+  text-align: center;
+}
+
+.state--value {
+  background-color: rgb(255, 0, 0);
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #262626;
+}
+
+
+
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #000;
+  line-height: 1;
+  font-family: 'Avenir Next LT W01 Bold', 'Avenir Next LT W01 Demi';
+}
+
+::selection {
+  color: #fff;
+  background: #666;
+}
+
+::-moz-selection {
+  color: #fff;
+  background: #666;
+}
+
+a:link {
+  color: #000;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #111;
+}
+
+a:hover {
+  color: #555;
+}
+
+a:active {
+  color: #999;
+}
+
+#bg {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+}
+
+#bg canvas {
+  visibility: hidden;
+}
+
+#wrap {
+  width: 100%;
+  height: 100%;
+}
+
+/*------------------------------------------------
+ head
+------------------------------------------------*/
+
+#head {
+  width: 100%;
+  height: 100%;
+  -webkit-transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+}
+
+#head .inner {
+  position: relative;
+  height: 100%;
+  margin: 0 80px;
+  line-height: 1.6;
+}
+
+#head .leftHead {
+  padding: 60px 0 0 0;
+}
+
+#head .leftHead p {
+  float: left;
+  width: 220px;
+  margin: 0 20px 0 0;
+}
+
+#head .leftHead:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+#head .leftHead .readA {}
+
+#head .leftHead .readB {}
+
+#head .rightHead {
+  position: absolute;
+  right: 0;
+  top: 60px;
+  width: 220px;
+}
+
+#head .rightHead .sound {
+  font-size: 12px;
+}
+
+#head .rightHead .sound a {
+  margin: 0 8px 0 2px;
+  padding: 2px 5px;
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+#head .rightHead .sound a:first-child {
+  margin: 0 8px 0 0;
+}
+
+#head .rightHead .sound a:hover {
+  opacity: 0.5;
+}
+
+#head .rightHead .sound a.on {
+  color: #fff;
+  background: #000;
+}
+
+#head .rightHead .sns {
+  position: absolute;
+  right: 0;
+  top: -3px;
+}
+
+#head .rightHead .sns li {
+  float: left;
+  margin: 0 9px 0 0;
+}
+
+#head .rightHead .sns li:last-child {
+  margin: 0;
+}
+
+#head .rightHead .sns li a {
+  display: block;
+  width: 26px;
+  height: 26px;
+  opacity: 0.2;
+  text-indent: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+#head .rightHead .sns li a:hover {
+  opacity: 1;
+}
+.projectClick{
+  grid-column: 1 / -1;
+  font-family: "Karla", sans-serif;
+  border-radius: 5px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.card {
+  max-width: 50%;
+    font-size: 12px;
+    flex: 0 0 auto;         /* ADD */
+    display: flex;          /* ADD */
+    flex-direction: column; /* ADD */
+    position: relative;
+}
+
+.card--image {
+  width: 100%;
+  border-radius: 0px;
+}
+
+.card--stats {
+  display: flex;
+  align-items: center;
+}
+
+.card--star {
+  height: 14px;
+}
+.card--name {
+  position: absolute;
+    top: 6px;
+    left: 6px;
+    padding: 5px 7px;
+    border-radius: 2px;
+    font-weight: bold;
+}
+ .centerArea {
+  left: 0%;
+  margin: 80px;
+}
+
+.centerArea .logo {
+  margin: 0 0 10px 0;
+  text-indent: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.centerArea .logo a {
+  display: block;
+  width: 100px;
+  height: 39px;
+  background-size: 220px;
+  -webkit-transition: all 0.2s;
+  -moz-transition: all 0.2s;
+  -o-transition: all 0.2s;
+  transition: all 0.2s;
+}
+
+ .centerArea .logo a:hover {
+  opacity: 0.6
+}
+
+.centerArea .state {
+  font-size: 65px;
+  /* text-align: center; */
+  line-height: 1.4;
+}
+
+#head .gnav {
+  position: fixed;
+  left: 0;
+  bottom: 0px !important;
+  width: 100%;
+}
+.red {
+  color: #ab1d1d;
+}
+.nav-items{
+  list-style: none;
+  display: flex;
+}
+.nav-items > li {
+  padding: 10px;
+}
+
+
+#head .gnav ul:after {
+  content: "";
+  display: block;
+  bottom: 360px;
+  clear: both;
+}
+
+#head .gnav ul li {
+  float: left;
+  width: 33.333%;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+#head .gnav ul li a {
+  position: relative;
+}
+
+#head .gnav ul li a:before {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  position: absolute;
+  left: 50%;
+  top: -20px;
+  margin: 0 0 0 -3px;
+  border-radius: 10px;
+  background: #000;
+  -webkit-transform: scale(0.6);
+  -moz-transform: scale(0.6);
+  -o-transform: scale(0.6);
+  transform: scale(0.6);
+  -webkit-transition: all 0.15s ease-in-out;
+  -moz-transition: all 0.15s ease-in-out;
+  -o-transition: all 0.15s ease-in-out;
+  transition: all 0.15s ease-in-out;
+}
+
+#head .gnav ul li a:hover:before {
+  -webkit-transform: scale(1.0);
+  -moz-transform: scale(1.0);
+  -o-transform: scale(1.0);
+  transform: scale(1.0);
+}
+
+#head .gnav ul li a.on:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -23px;
+  width: 100%;
+  height: 4px;
+  background: #000;
+}
+
+.mainlogo img {
+  width: 100%;
+}
+
+#head .leftHead p.mainlogo  {
+  float: left;
+  width: 55px;
+  margin: 0 10px 0 0;
+}
+
+#head .leftHead .readA, #head .leftHead .readB {
+  margin-top: 10px;
+}
+
+/* Head second */
+
+#head.second {
+  height: 426px;
+}
+
+/*------------------------------------------------
+ Contents
+------------------------------------------------*/
+
+#contents {
+  position: relative;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* contents second */
+
+#contents.second {
+  padding: 27px 0 0 0;
+}
+
+#contents:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+#contents #container {}
+
+#contents #container>div {
+  padding: 0 0 100px 0;
+}
+
+#contents .head {
+  width: 700px;
+  margin: 0 auto 60px auto;
+}
+
+#contents .head .pageTtl {
+  font-size: 48px;
+  text-align: center;
+}
+
+#contents .head .sub {
+  padding: 12px 0 0 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+#contents .box {
+  width: 700px;
+  margin: 0 auto;
+}
+
+#contents .text {
+  margin-bottom: 40px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+#contents .text p {
+  margin: 0 0 20px 0;
+}
+
+#contents .text p:last-child {
+  margin: 0;
+}
+
+#contents .jp {
+  font-family: 'ãƒ’ãƒ©ã‚®ãƒŽè§’ã‚´ Pro W3', 'Hiragino Kaku Gothic Pro', 'ãƒ¡ã‚¤ãƒªã‚ª', Meiryo, 'ï¼­ï¼³ ï¼°ã‚´ã‚·ãƒƒã‚¯', sans-serif;
+  font-weight: bold;
+}
+
+#contents .en {
+  font-family: 'AvenirNextLTW01-Medium';
+  letter-spacing: 0.05em;
+  color: #666;
+}
+
+#contents .controls {
+  padding: 15px 0 0 0;
+  border-top: #000 solid 3px;
+}
+
+#contents .controls li {
+  width: 50%;
+  font-size: 20px;
+}
+
+#contents .controls li a {}
+
+#contents .controls .prev {
+  float: left;
+}
+
+#contents .controls .next {
+  float: right;
+  text-align: right;
+}
+
+/*------------------------------------------------
+ Work Index
+------------------------------------------------*/
+
+#workIndex {
+  margin: -27px 0 0 0;
+  padding: 0 0 100px 0;
+}
+
+#workIndex .thumb {
+  position: relative;
+  float: left;
+  width: 50%;
+  font-size: 0;
+}
+
+#workIndex .thumb a {
+  display: block;
+}
+
+#workIndex .thumb header {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.85);
+  opacity: 0;
+  -webkit-transition: all 0.15s ease-in-out;
+  -moz-transition: all 0.15s ease-in-out;
+  -o-transition: all 0.15s ease-in-out;
+  transition: all 0.15s ease-in-out;
+}
+
+#workIndex .thumb header:hover {
+  opacity: 1;
+}
+
+#workIndex .thumb header div {
+  position: relative;
+  top: 50%;
+  margin: -23px 0 0 0;
+}
+
+#workIndex .thumb header div h1 {
+  position: relative;
+  margin: 0 0 5px 0;
+  font-size: 28px;
+}
+
+#workIndex .thumb header div p {
+  font-size: 14px;
+  font-family: 'AvenirNextLTW01-Medium';
+  line-height: 1.4;
+}
+
+#workIndex .thumb .img {}
+
+#workIndex .thumb .img img {
+  width: 100%;
+  height: auto;
+}
+
+/*------------------------------------------------
+ Work Detail
+------------------------------------------------*/
+
+#workDetail {
+  padding: 0 0 100px 0;
+}
+
+#workDetail .slider {
+  position: relative;
+  width: 100%;
+  margin: 0 0 40px 0;
+  border-top: #eee solid 1px;
+  border-bottom: #eee solid 1px;
+  overflow: hidden;
+}
+
+#workDetail .slider .slides {
+  width: 100%;
+  font-size: 0;
+  -webkit-backface-visibility: hidden;
+  -webkit-transform-style: preserve-3d;
+}
+
+#workDetail .slider .slides:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+#workDetail .slider .slides .slide {
+  height: 100%;
+  float: left;
+  clear: none;
+}
+
+#workDetail .slider .slider-arrows {}
+
+#workDetail .slider .slider-arrow {
+  position: absolute;
+  top: 50%;
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin: -30px 0 0 0;
+  text-indent: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workDetail .slider .slider-arrow:before {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 60px;
+  background: #000;
+  border-radius: 30px;
+  -webkit-transform: scale(0.0);
+  -moz-transform: scale(0.0);
+  -o-transform: scale(0.0);
+  transform: scale(0.0);
+  -webkit-transition: all 0.25s ease-in-out;
+  -moz-transition: all 0.25s ease-in-out;
+  -o-transition: all 0.25s ease-in-out;
+  transition: all 0.25s ease-in-out;
+}
+
+#workDetail .slider .slider-arrow:after {
+  content: "";
+  display: block;
+  width: 11px;
+  height: 16px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: -8px 0 0 -5px;
+}
+
+#workDetail .slider .slider-arrow:hover:before {
+  -webkit-transform: scale(1.0);
+  -moz-transform: scale(1.0);
+  -o-transform: scale(1.0);
+  transform: scale(1.0);
+}
+
+#workDetail .slider .slider-arrow--right {
+  right: 30px;
+}
+
+
+
+#workDetail .slider .slider-nav {
+  position: absolute;
+  bottom: 30px;
+}
+
+#workDetail .slider .slider-nav__item {
+  width: 9px;
+  height: 9px;
+  float: left;
+  clear: none;
+  display: block;
+  margin: 0 5px;
+  border-radius: 100%;
+  border: #666 solid 1px;
+}
+
+#workDetail .slider .slider-nav__item:hover {
+  background: #666;
+}
+
+#workDetail .slider .slider-nav__item--current {
+  background: #222;
+  border: #222 solid 1px;
+}
+
+#workDetail .slider .slides li {}
+
+#workDetail .slider .slides li a {}
+
+#workDetail .slider .slides li img {
+  width: 100%;
+  height: auto;
+}
+
+#workDetail .data {
+  margin: 0 auto 40px auto;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+#workDetail .data:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+#workDetail .data .credit {}
+
+#workDetail .data .info {
+  font-family: 'AvenirNextLTW01-Medium';
+}
+
+#workDetail .data ul {
+  float: left;
+  width: 340px;
+}
+
+#workDetail .data ul li {}
+
+/*------------------------------------------------
+ About
+------------------------------------------------*/
+
+#about {
+  padding: 0 0 100px 0;
+}
+
+#about .detail {
+  border-top: #000 solid 3px;
+}
+
+#about .detail tr {
+  font-size: 14px;
+  line-height: 1.7;
+  border-bottom: #ddd solid 2px;
+}
+
+#about .detail tr:last-child {
+  border-bottom: #000 solid 3px;
+}
+
+#about .detail th {
+  padding: 15px 10px 15px 0;
+}
+
+#about .detail td {
+  padding: 15px 0;
+}
+
+#about .detail td div {
+  margin: 0 0 10px 0;
+}
+
+#about .detail td div:last-child {
+  margin: 0;
+}
+
+/*------------------------------------------------
+ Access
+------------------------------------------------*/
+
+#access {
+  padding: 0 0 60px 0;
+}
+
+#access .gmap {
+  margin: 0 0 40px 0;
+}
+
+#access .gmap #mapCanvas {
+  width: 100%;
+  height: 400px;
+}
+
+/*------------------------------------------------
+ Contact
+------------------------------------------------*/
+
+#contact {
+  padding: 0 0 160px 0;
+}
+
+#contact .text {
+  text-align: center;
+}
+
+#contact .text .addr {
+  font-size: 38px;
+}

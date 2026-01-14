@@ -1,0 +1,45 @@
+{
+  "name": "jmedialab-react",
+  "private": true,
+  "scripts": {
+    "start": "react-scripts start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "ES2015",
+    "outDir": "dist",
+    "allowSyntheticDefaultImports": true,
+    "jsx": "react"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.11.3",
+    "@react-three/fiber": "8.0.20",
+    "bootstrap": "^5.3.3",
+    "lamina": "1.1.20",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "^5.0.1",
+    "three": "0.142.0"
+  },
+  "main": "/index.js",
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/plugin-proposal-optional-chaining": "^7.21.0",
+    "@babel/preset-env": "^7.25.4",
+    "@babel/preset-react": "^7.24.7",
+    "raw-loader": "^4.0.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
